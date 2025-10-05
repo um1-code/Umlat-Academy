@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML Tutorial — Lesson 1 | Umlat Academy</title>
+
+  <!-- Prism for syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Your styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Table of Contents -->
+  <aside id="toc">
+    <div class="toc-inner">
+      <h3><i class="fa-solid fa-chalkboard"></i> Contents</h3>
+      <nav>
+        <a href="#intro">Introduction</a>
+        <a href="#structure">HTML Structure</a>
+        <a href="#common">Common Tags</a>
+        <a href="#images-links">Images & Links</a>
+        <a href="#lists">Lists</a>
+        <a href="#wrap-up">Wrap Up</a>
+
+         <div class="sidebar-home">
+    <a href="/index.html"><i class="fa-solid fa-house"></i></a>
+  </div>
+      </nav>
+    </div>
+    <button id="toc-toggle" aria-label="Toggle table of contents"><i class="fa-solid fa-bars"></i></button>
+  </aside>
+
+  <!-- Main content -->
+  <div id="page-wrap">
+    <header class="site-header">
+      <div class="brand">
+        <a id="logo">Umlat Academy</a>
+        <i class="fa-brands fa-html5 html-icon" title="HTML5"></i>
+      </div>
+      <p class="tag">Lesson 1 — Introduction to HTML</p>
+    </header>
+
+    <main id="content">
+      <!-- Section: Intro -->
+      <section id="intro" class="lesson">
+        <h2>What is HTML?</h2>
+        <p>
+          HTML (<strong>HyperText Markup Language</strong>) is the standard markup language used to create the structure and content of web pages — headings, paragraphs, lists, images, links and more.
+        </p>
+
+        <div class="example">
+          <h3>Example — Basic HTML page</h3>
+          <pre><code class="language-html" data-src='
+&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+'>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+          <div class="demo">
+            <label>Live preview:</label>
+            <iframe class="preview-frame" sandbox="allow-same-origin"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Structure -->
+      <section id="structure" class="lesson">
+        <h2>HTML Document Structure</h2>
+        <p>
+          An HTML file is composed of nested elements. The key parts are:
+          <ul>
+            <li><code>&lt;!doctype html&gt;</code> — declares the document type</li>
+            <li><code>&lt;html&gt;</code> — root element</li>
+            <li><code>&lt;head&gt;</code> — metadata, title, links</li>
+            <li><code>&lt;body&gt;</code> — page content</li>
+          </ul>
+        </p>
+
+        <div class="example">
+          <h3>Example — Head &amp; body</h3>
+          <pre><code class="language-html" data-src='
+&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;Document Structure&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Page Title&lt;/h1&gt;
+    &lt;p&gt;Page content goes here.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+'></code></pre>
+
+          <div class="demo">
+            <label>Live preview:</label>
+            <iframe class="preview-frame" sandbox="allow-same-origin"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Common tags -->
+      <section id="common" class="lesson">
+        <h2>Common HTML Tags</h2>
+        <p>Here are some frequently used tags:</p>
+        <ul>
+          <li><code>&lt;h1&gt; - &lt;h6&gt;</code> — headings</li>
+          <li><code>&lt;p&gt;</code> — paragraph</li>
+          <li><code>&lt;a&gt;</code> — link</li>
+          <li><code>&lt;img&gt;</code> — image</li>
+          <li><code>&lt;ul&gt; / &lt;ol&gt; / &lt;li&gt;</code> — lists</li>
+        </ul>
+
+        <div class="example">
+          <h3>Example — Headings &amp; paragraphs</h3>
+          <pre><code class="language-html" data-src='
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;p&gt;A paragraph with &lt;strong&gt;strong&lt;/strong&gt; and &lt;em&gt;emphasized&lt;/em&gt; text.&lt;/p&gt;
+'>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;p&gt;A paragraph with &lt;strong&gt;strong&lt;/strong&gt; and &lt;em&gt;emphasized&lt;/em&gt; text.&lt;/p&gt;
+</code></pre>
+
+          <div class="demo">
+            <label>Live preview:</label>
+            <iframe class="preview-frame" sandbox="allow-same-origin"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Images and links -->
+      <section id="images-links" class="lesson">
+        <h2>Images &amp; Links</h2>
+        <p>
+          Use <code>&lt;img src="..." alt="..."&gt;</code> for images and <code>&lt;a href="..."&gt;</code> for links.
+        </p>
+
+        <div class="example">
+          <h3>Example — Image &amp; Link</h3>
+          <pre><code class="language-html" data-src='
+&lt;p&gt;Visit &lt;a href="https://developer.mozilla.org/" target="_blank"&gt;MDN Web Docs&lt;/a&gt; for tutorials.&lt;/p&gt;
+&lt;img src="https://images.hdqwalls.com/wallpapers/a-neon-city-4m.jpg" alt="neon city" style="max-width:100%;height:auto;border-radius:6px;"&gt;
+'>&lt;p&gt;Visit &lt;a href="https://developer.mozilla.org/" target="_blank"&gt;MDN Web Docs&lt;/a&gt; for tutorials.&lt;/p&gt;
+&lt;img src="https://images.hdqwalls.com/wallpapers/a-neon-city-4m.jpg" alt="neon city" style="max-width:100%;height:auto;border-radius:6px;"&gt;
+</code></pre>
+
+          <div class="demo">
+            <label>Live preview:</label>
+            <iframe class="preview-frame" sandbox="allow-same-origin"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Lists -->
+      <section id="lists" class="lesson">
+        <h2>Lists</h2>
+        <p>Ordered and unordered lists are used to group items:</p>
+
+        <div class="example">
+          <h3>Example — Lists</h3>
+          <pre><code class="language-html" data-src='
+&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Install editor&lt;/li&gt;
+  &lt;li&gt;Write HTML&lt;/li&gt;
+  &lt;li&gt;Open in browser&lt;/li&gt;
+&lt;/ol&gt;
+'>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Install editor&lt;/li&gt;
+  &lt;li&gt;Write HTML&lt;/li&gt;
+  &lt;li&gt;Open in browser&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+
+          <div class="demo">
+            <label>Live preview:</label>
+            <iframe class="preview-frame" sandbox="allow-same-origin"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wrap up -->
+      <section id="wrap-up" class="lesson">
+        <h2>Wrap Up</h2>
+        <p>
+          This lesson covered the basics: what HTML is, document structure, and common tags.
+          Next lessons can cover <em>forms</em>, <em>semantic HTML</em>, and <em>accessibility</em>.
+        </p>
+
+        <div class="callout">
+          <strong>Tip:</strong> practice by creating small pages and inspecting them in your browser.
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Umlat Academy • HTML Basics • Techy Neon Theme</p>
+    </footer>
+  </div>
+
+  <!-- Prism + app script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

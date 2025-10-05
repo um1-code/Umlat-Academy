@@ -1,0 +1,228 @@
+/* Neon City Base Style (Your original) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: url("https://images.hdqwalls.com/wallpapers/a-neon-city-4m.jpg") no-repeat center center/cover;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 20, 0.5);
+  backdrop-filter: blur(5px);
+  z-index: -1;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  width: 100%;
+  max-width: 70rem;
+  overflow: auto;
+  background: rgba(255, 255, 255, 0);
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 0 50px rgba(0, 255, 255, 0.3);
+  max-height: 85vh;
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 1s ease;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin-top: 8px;
+}
+
+nav {
+  width: 90%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 10px;
+  margin-bottom: 9px;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+a {
+  color: white;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.8rem 1rem;
+  margin: 0.5rem;
+  transition: all 0.4s ease;
+}
+
+a:hover {
+  background: linear-gradient(45deg, #6a00f4, #00e0ff);
+  color: white;
+  box-shadow: 0 0 15px #00e0ff, 0 0 30px #6a00f4;
+}
+
+#logo {
+  background: linear-gradient(to right, #00e0ff, #6a00f4);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.link {
+  margin-left: auto;
+}
+
+/* ===== Playground Area ===== */
+.editor-section {
+  display: grid;
+  max-height: 65dvh;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  width: 100%;
+  animation: bgShift 10s ease-in-out infinite alternate;
+}
+
+@keyframes bgShift {
+  0% { box-shadow: 0 0 25px #00e0ff; }
+  100% { box-shadow: 0 0 25px #6a00f4; }
+}
+
+.code-area, .preview-area {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.code-area:hover, .preview-area:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px #00e0ff, 0 0 50px #6a00f4;
+}
+
+pre {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 15px;
+  text-align: left;
+  overflow: auto;
+  box-shadow: 0 0 10px rgba(0, 198, 255, 0.2);
+}
+
+#code {
+  display: block;
+  max-height: 250px;
+  outline: none;
+  font-family: 'Fira Code', monospace;
+  font-size: 1rem;
+  color: #00e0ff;
+  overflow: auto;
+}
+
+#run {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #7b2ff7, #00c6ff);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#run:hover {
+  box-shadow: 0 0 20px #00e0ff, 0 0 40px #6a00f4;
+  transform: scale(1.05);
+}
+
+.preview-area iframe {
+  width: 100%;
+  height: 310px;
+  background: white;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Glow Icon */
+.html-icon {
+  font-size: 4rem;
+  color: #E34F26;
+  animation: pulseGlow 3s ease-in-out infinite;
+  text-shadow: 0 0 20px rgba(227, 79, 38, 0.6),
+               0 0 40px rgba(227, 79, 38, 0.4);
+  transition: all 0.3s ease;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { text-shadow: 0 0 30px rgba(227,79,38,0.9), 0 0 60px rgba(227,79,38,0.7); }
+  50% { text-shadow: 0 0 20px rgba(227,79,38,0.6), 0 0 40px rgba(227,79,38,0.4); }
+}
+
+/* Headers */
+h1, h2 {
+  background: linear-gradient(45deg, #7b2ff7, #00c6ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  transition: all 0.4s ease;
+  text-shadow: 0 0 10px rgba(123, 47, 247, 0.6);
+}
+
+h1:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 25px rgba(123, 47, 247, 1), 0 0 50px rgba(0, 198, 255, 1);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.6);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #00e0ff, #6a00f4);
+  border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .editor-section {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  #run {
+    width: 100%;
+  }
+}

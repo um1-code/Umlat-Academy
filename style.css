@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+/* Full-screen animated neon background */
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: url("https://images.hdqwalls.com/wallpapers/a-neon-city-4m.jpg") no-repeat center center;
+  animation: moveBg 20s linear infinite alternate;
+}
+
+/* Animate background left to right and back */
+@keyframes moveBg {
+    0% {background-position: 0% center; }
+100% {background-position: 100% center;}
+}
+
+/* Dark glassy overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 20, 0.5);
+  backdrop-filter: blur(5px);
+  z-index: -1;
+}
+
+/* Centered main container */
+.container {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  overflow: hidden;
+}
+
+/* Navigation Bar */
+.nav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin-top: 20px;
+}
+
+nav {
+  width: 90%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 10px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* Links */
+a {
+  color: white;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.8rem 1rem;
+  margin: 0.5rem;
+  transition: all 0.4s ease;
+}
+
+a:hover {
+  background: linear-gradient(45deg, #6a00f4, #00e0ff);
+  color: white;
+  box-shadow: 0 0 15px #00e0ff, 0 0 30px #6a00f4;
+}
+
+#logo {
+  background: linear-gradient(to right, #00e0ff, #6a00f4);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.link {
+  margin-left: auto;
+}
+
+/* Slideshow Container */
+.slideshow {
+  width: 100%;
+  max-width: 950px;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 50px rgba(0, 255, 255, 0.3);
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: background 1s ease;
+}
+
+/* Slides */
+.slide {
+  display: none;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
+
+/* Neon Gradient Text */
+h1, h2 {
+  background: linear-gradient(45deg, #ff00cc, #3333ff, #00ffff, #ff6600);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+ul {
+  text-align: left;
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+p {
+  font-size: 1.1em;
+  display: block;
+}
+
+.icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+  color: #00e0ff;
+}
+
+/* Buttons */
+button {
+  margin: 15px 10px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+button:hover {
+  background: linear-gradient(45deg, #00e0ff, #6a00f4);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00e0ff, 0 0 40px #6a00f4;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Dots */
+.dots {
+  display: flex;
+  justify-content: center;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 6px;
+  background-color: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: linear-gradient(45deg, #00e0ff, #6a00f4);
+  box-shadow: 0 0 10px #00e0ff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #00e0ff, #6a00f4);
+  border-radius: 5px;
+}
+
+
+/* 🌐 RESPONSIVE DESIGN */
+
+/* For screens below 1024px (laptops & tablets) */
+@media (max-width: 1024px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .link a {
+    margin: 0.3rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .slideshow {
+    max-width: 90%;
+    padding: 30px;
+    min-height: 65vh;
+  }
+
+  h1, h2 {
+    font-size: 1.6rem;
+  }
+
+  ul, p {
+    font-size: 1em;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+}
+
+/* For tablets and medium phones */
+@media (max-width: 768px) {
+  body {
+    background-size: cover;
+  }
+
+  nav {
+    width: 95%;
+  }
+
+  #logo {
+    font-size: 1.5rem;
+  }
+
+  .slideshow {
+    padding: 25px;
+    border-radius: 15px;
+  }
+
+  h1, h2 {
+    font-size: 1.4rem;
+  }
+
+  ul, p {
+    font-size: 0.95rem;
+  }
+
+  .icon {
+    font-size: 2.5rem;
+  }
+
+  button {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+
+  .btn {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* For small phones */
+@media (max-width: 480px) {
+  .nav-container {
+    margin-top: 10px;
+  }
+
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .link {
+    margin-left: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .container {
+    height: auto;
+    padding: 20px;
+  }
+
+  .slideshow {
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 95%;
+  }
+
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+
+  ul, p {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .icon {
+    font-size: 2.2rem;
+  }
+
+  button {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .dots {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
+
+/* For ultra-wide screens */
+@media (min-width: 1600px) {
+  .slideshow {
+    max-width: 1100px;
+  }
+
+  h1, h2 {
+    font-size: 2.2rem;
+  }
+
+  p, ul {
+    font-size: 1.2rem;
+  }
+}

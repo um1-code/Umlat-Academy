@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon HTML Playground</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" />
+</head>
+<body>
+  <div class="nav-container">
+    <nav>
+      <a href="#" id="logo">Umlat Academy</a>
+      <div class="link">
+        <a href="/index.html">Home</a>
+        <a href="#">About</a>
+      </div>
+    </nav>
+  </div>
+
+  <div id="container">
+    <main>
+      <div class="editor-section">
+        <div class="code-area">
+          <h1>HTML Playground <i class="fa-brands fa-html5 html-icon"></i></h1>
+          <pre><code class="language-html" id="code" contenteditable="true">
+&lt;h2&gt;Welcome to the Neon Playground&lt;/h2&gt;
+&lt;p&gt;Edit this code and see the magic below!&lt;/p&gt;
+          </code></pre>
+          <button id="run">Run Code</button>
+        </div>
+
+        <div class="preview-area">
+          <h2>Live Preview</h2>
+          <iframe id="preview"></iframe>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-html.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
